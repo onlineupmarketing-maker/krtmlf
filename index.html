@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing - KratomLife</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .overall-wrapper {
+      background: url('pozadi.png') no-repeat center center;
+      background-size: cover;
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      text-align: center;
+    }
+    @media (max-width: 768px) {
+      .overall-wrapper {
+        background-image: url('pozadi_mobile.png');
+      }
+    }
+
+    /* Středový box */
+    .content-box {
+      background-color: #f1f1f1;
+      color: #000000;
+      padding: 40px;
+      border-radius: 8px;
+      max-width: 600px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .content-box h1 {
+      font-size: 2em;
+      margin-bottom: 1rem;
+    }
+    .content-box p {
+      font-size: 1.1em;
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      font-size: 1em;
+      font-weight: bold;
+      text-decoration: none;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      width: auto; /* ne přes celou šířku */
+    }
+    .btn-primary {
+      background-color: #343434;
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background-color: #4f4f4f;
+    }
+  </style>
+</head>
+<body>
+  <div class="overall-wrapper">
+    <div class="content-box">
+      <h1>Obchod s přírodním bohatstvím Indonésie</h1>
+      <p>Hledáš přírodní poklady z Indonésie, čistou energii ze srdce pralesa?</p>
+      <p>U nás v obchodě najdeš zelený, červený, zlatý i bílý prášek a tablety všeho druhu!</p>
+      <p>Neváhej a nakupuj prémiovou kvalitu za nízké ceny.</p>
+      <a href="https://kratomlife.cz" class="btn btn-primary">Přejít do obchodu</a>
+    </div>
+  </div>
+</body>
+</html>
